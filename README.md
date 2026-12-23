@@ -33,4 +33,4 @@ Gerade arbeite ich an **Elbgleis**, einer freien App für Bus und Bahn in Dresde
 
 ## Kontakt
 
-Idee, Frage oder Lust mitzumachen? Schreib mir auf Discord: **`zollfahndungsdienst`**
+Idee, Frage oder Lust mitzumachen? [Schreib mir hier auf GitHub](https://github.com/lxap-dev/elbgleis/issues/new/choose).
