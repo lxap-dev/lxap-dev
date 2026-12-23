@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="img/hero.webp" alt="Apps. Bots. Tools. Gerade in Arbeit: Elbgleis, eine App für Bus und Bahn." width="100%">
+  <img src="img/synzx.webp" alt="Synzx. Apps. Bots. Tools. Gerade in Arbeit: Elbgleis, eine App für Bus und Bahn." width="100%">
 </p>
 
 <p align="center">
