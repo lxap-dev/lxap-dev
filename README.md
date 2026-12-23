@@ -1,25 +1,36 @@
 <p align="center">
-  <img src="img/lxap.webp" alt="Lxap. Apps. Bots. Tools. Gerade in Arbeit: Elbgleis, eine App für Bus und Bahn." width="100%">
+  <img src="img/kopf.svg" alt="Lxap: Apps, Bots, Tools" width="100%">
 </p>
 
-<p align="center">
-  <a href="https://github.com/lxap-dev/elbgleis"><img src="img/elbgleis.webp" alt="Elbgleis: die Nahverkehrs-App, die sagt, wann du los musst. TypeScript, Swift, Java." width="100%"></a>
-</p>
+### Hi, ich bin Lxap 👋
 
-<p align="center">
-  <a href="https://github.com/lxap-dev/FiveM-Fraktionsverwaltungs-Bot"><img src="img/fraktion.webp" alt="Fraktions-Bot: Fraktionen für FiveM in Discord verwalten. JavaScript, Discord.js." width="49.2%"></a>
-  <a href="https://github.com/lxap-dev/FiveM-RCON-Discord-Bot"><img src="img/rcon.webp" alt="RCON-Bot: den FiveM-Server direkt aus Discord steuern. JavaScript, txAdmin." width="49.2%"></a>
-</p>
+Ich baue Apps, Discord-Bots und kleine Tools, die einem im Alltag Arbeit abnehmen.<br>
+Gerade arbeite ich an **Elbgleis**, einer freien App für Bus und Bahn in Dresden und Sachsen.
 
-<p align="center">
-  <a href="https://github.com/lxap-dev/teams-holiday-manager"><img src="img/teams.webp" alt="Teams Holiday Manager: trägt Feiertage automatisch in Microsoft Teams ein. PowerShell." width="100%"></a>
-</p>
+## Aktuelles Projekt
 
-<p align="center">
-  <img src="img/technik.webp" alt="TypeScript, JavaScript, Node.js, Discord.js, PowerShell, Lua, FiveM" width="100%">
-</p>
+<a href="https://github.com/lxap-dev/elbgleis"><img src="img/elbgleis.webp" alt="Elbgleis: die Nahverkehrs-App, die sagt, wann du los musst" width="100%"></a>
 
-<p align="center">
-  <b>Idee, Frage oder Lust mitzumachen?</b><br>
-  Discord: <code>zollfahndungsdienst</code> · oder ein <a href="https://github.com/lxap-dev/elbgleis/issues/new/choose">Issue bei Elbgleis</a>
-</p>
+- **Sagt dir, wann du losgehen musst**, nicht nur, wann die Bahn fährt
+- **Live-Abfahrten und Begleitung** während der Fahrt
+- **Ohne Werbung, ohne Konto**, Open Source
+
+**[Ansehen](https://github.com/lxap-dev/elbgleis)** · **[Testversion laden](https://github.com/lxap-dev/elbgleis/releases/tag/v0.2.0)** (Android, Windows)
+
+## Weitere Projekte
+
+| Projekt | Was es macht | Gebaut mit |
+| :-- | :-- | :-- |
+| 🎮 [**Fraktions-Bot**](https://github.com/lxap-dev/FiveM-Fraktionsverwaltungs-Bot) | Fraktionen für FiveM in Discord erstellen, verwarnen und auflösen | JavaScript, Discord.js |
+| 🖥️ [**RCON-Bot**](https://github.com/lxap-dev/FiveM-RCON-Discord-Bot) | FiveM-Server direkt aus Discord steuern | JavaScript, txAdmin |
+| 📅 [**Teams Holiday Manager**](https://github.com/lxap-dev/teams-holiday-manager) | Feiertage automatisch in Microsoft Teams eintragen | PowerShell |
+
+## Womit ich arbeite
+
+**Apps** &nbsp; `TypeScript` `Preact` `Capacitor` `Electron`<br>
+**Bots** &nbsp; `JavaScript` `Node.js` `Discord.js`<br>
+**Tools** &nbsp; `PowerShell` `Lua` `FiveM`
+
+## Kontakt
+
+Idee, Frage oder Lust mitzumachen? Schreib mir auf Discord: **`zollfahndungsdienst`**
