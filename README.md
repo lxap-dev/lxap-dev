@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="img/kopf.svg" alt="Lxap: Apps, Bots, Tools" width="100%">
+  <img src="img/lxap.svg" alt="Lxap: Apps, Bots, Tools" width="100%">
 </p>
 
 ### Hi, ich bin Lxap 👋
