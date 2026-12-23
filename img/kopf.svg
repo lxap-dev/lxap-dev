@@ -6,7 +6,7 @@
 @keyframes g{from{opacity:.55}to{opacity:1}}
 .s{transform:translateX(-500px);animation:s 6s cubic-bezier(.45,0,.55,1) infinite}
 @keyframes s{0%,15%{transform:translateX(-500px)}70%,100%{transform:translateX(1400px)}}
-@media (prefers-reduced-motion:reduce){.r,.g,.s{animation-play-state:paused}}
+@media (prefers-reduced-motion:reduce){.r{animation-play-state:paused}}
 </style>
 <defs>
 <clipPath id="p"><rect width="1280" height="400" rx="24"/></clipPath>
