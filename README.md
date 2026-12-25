@@ -2,35 +2,26 @@
   <img src="img/lxap.svg" alt="Lxap: Apps, Bots, Tools" width="100%">
 </p>
 
-### Hi, ich bin Lxap 👋
+### Hi, I'm Lxap 👋
 
-Ich baue Apps, Discord-Bots und kleine Tools, die einem im Alltag Arbeit abnehmen.<br>
-Gerade arbeite ich an **Elbgleis**, einer freien App für Bus und Bahn in Dresden und Sachsen.
+I build small, honest tools that **explain what your computer is doing**, and an open-source transit app for Dresden.<br>
+No ads, no tracking, no account. Ich spreche auch Deutsch.
 
-## Aktuelles Projekt
+## Tools
 
-<a href="https://github.com/lxap-dev/elbgleis"><img src="img/elbgleis.webp" alt="Elbgleis: die Nahverkehrs-App, die sagt, wann du los musst" width="100%"></a>
-
-- **Sagt dir, wann du losgehen musst**, nicht nur, wann die Bahn fährt
-- **Live-Abfahrten und Begleitung** während der Fahrt
-- **Ohne Werbung, ohne Konto**, Open Source
-
-**[Ansehen](https://github.com/lxap-dev/elbgleis)** · **[Testversion laden](https://github.com/lxap-dev/elbgleis/releases/tag/v0.2.0)** (Android, Windows)
-
-## Weitere Projekte
-
-| Projekt | Was es macht | Gebaut mit |
+| Tool | The question it answers | Built with |
 | :-- | :-- | :-- |
-| 🎮 [**Fraktions-Bot**](https://github.com/lxap-dev/FiveM-Fraktionsverwaltungs-Bot) | Fraktionen für FiveM in Discord erstellen, verwarnen und auflösen | JavaScript, Discord.js |
-| 🖥️ [**RCON-Bot**](https://github.com/lxap-dev/FiveM-RCON-Discord-Bot) | FiveM-Server direkt aus Discord steuern | JavaScript, txAdmin |
-| 📅 [**Teams Holiday Manager**](https://github.com/lxap-dev/teams-holiday-manager) | Feiertage automatisch in Microsoft Teams eintragen | PowerShell |
+| 🔍 [**preopen**](https://github.com/lxap-dev/preopen) | What will this repo run when I open it? | Node.js |
+| 🌙 [**whyawake**](https://github.com/lxap-dev/whyawake) | Why did my PC wake up at 3 am? | PowerShell |
+| 🗑️ [**safe-to-delete**](https://github.com/lxap-dev/safe-to-delete) | Can I delete this huge Windows folder? | PowerShell |
+| 📅 [**Teams Holiday Manager**](https://github.com/lxap-dev/teams-holiday-manager) | How do I get public holidays into Teams? | PowerShell |
 
-## Womit ich arbeite
+## App
 
-**Apps** &nbsp; `TypeScript` `Preact` `Capacitor` `Electron`<br>
-**Bots** &nbsp; `JavaScript` `Node.js` `Discord.js`<br>
-**Tools** &nbsp; `PowerShell` `Lua` `FiveM`
+<a href="https://github.com/lxap-dev/elbgleis"><img src="img/elbgleis.webp" alt="Elbgleis, the transit app that tells you when to leave" width="100%"></a>
 
-## Kontakt
+**[Elbgleis](https://github.com/lxap-dev/elbgleis)** tells you when *you* have to leave, not just when the tram does. [Download](https://github.com/lxap-dev/elbgleis/releases/latest)
 
-Idee, Frage oder Lust mitzumachen? [Schreib mir hier auf GitHub](https://github.com/lxap-dev/elbgleis/issues/new/choose).
+## Discord bots for FiveM
+
+[Fraktions-Bot](https://github.com/lxap-dev/FiveM-Fraktionsverwaltungs-Bot) · [RCON-Bot](https://github.com/lxap-dev/FiveM-RCON-Discord-Bot)
