@@ -4,10 +4,22 @@
 
 ### Hi, I'm Lxap 👋
 
-I build small, honest tools that **explain what your computer is doing**, and an open-source transit app for Dresden.<br>
+I build small, honest tools that **do one job on your own device**, and an open-source transit app for Dresden.<br>
 No ads, no tracking, no account. Ich spreche auch Deutsch.
 
-## Tools
+## New: five tools for everyday jobs
+
+Each one has a 30-second video.
+
+| Tool | What it does | Try it | Video |
+| :-- | :-- | :-- | :-- |
+| 📸 [**dropkit**](https://github.com/lxap-dev/dropkit) | Shrinks photos, removes the location, makes a PDF | [Open](https://lxap-dev.github.io/dropkit/) | [▶ Watch](https://youtube.com/shorts/8Z7ZYdMOI_U) |
+| ⬛ [**blackout**](https://github.com/lxap-dev/blackout) | Finds and hides passwords, keys and emails before you paste text into an AI | [Open](https://lxap-dev.github.io/blackout/) | [▶ Watch](https://youtube.com/shorts/tPbr0MlqWVI) |
+| 🗺️ [**tokenmap**](https://github.com/lxap-dev/tokenmap) | Shows which files fill your AI's context window | [Open](https://lxap-dev.github.io/tokenmap/) | [▶ Watch](https://youtube.com/shorts/Z5uMwof1iPo) |
+| 🤝 [**handover**](https://github.com/lxap-dev/handover) | Moves files between phone and computer with a QR code | `npx @lxap-dev/handover` | [▶ Watch](https://youtube.com/shorts/W2HIWWQKvpU) |
+| 🎬 [**recstage**](https://github.com/lxap-dev/recstage) | Records your screen with a finished look, no editing | [Open](https://lxap-dev.github.io/recstage/) | [▶ Watch](https://youtube.com/shorts/hGM9OJ7rx6E) |
+
+## Tools for Windows and developers
 
 | Tool | The question it answers | Built with |
 | :-- | :-- | :-- |
