@@ -11,7 +11,7 @@ No ads, no tracking, no account. Ich spreche auch Deutsch.
 
 | Tool | The question it answers | Built with |
 | :-- | :-- | :-- |
-| 🔍 [**preopen**](https://github.com/lxap-dev/preopen) | What will this repo run when I open it? | Node.js |
+| 🔍 [**preopen**](https://github.com/lxap-dev/preopen) | What will this repo run when I open it? [Try it in your browser](https://lxap-dev.github.io/preopen/) | Node.js |
 | 🌙 [**whyawake**](https://github.com/lxap-dev/whyawake) | Why did my PC wake up at 3 am? | PowerShell |
 | 🗑️ [**safe-to-delete**](https://github.com/lxap-dev/safe-to-delete) | Can I delete this huge Windows folder? | PowerShell |
 | 📅 [**Teams Holiday Manager**](https://github.com/lxap-dev/teams-holiday-manager) | How do I get public holidays into Teams? | PowerShell |
